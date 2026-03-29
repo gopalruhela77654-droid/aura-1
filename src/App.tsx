@@ -256,7 +256,7 @@ export default function App() {
         <div className="flex items-center gap-8">
           <div className="flex flex-col">
             <a href="#" className="text-2xl font-serif font-bold tracking-tighter leading-none">AURA</a>
-            <span className="relative text-[8px] font-serif font-light tracking-[0.5em] uppercase opacity-50">
+            <span className="relative text-[8px] font-serif font-light tracking-[0.5em] uppercase opacity-50 -ml-0.5">
               PROFESSIONAL
               <motion.div 
                 className="absolute -top-1 -right-1 text-white drop-shadow-[0_0_4px_rgba(255,255,255,1)]"
@@ -678,9 +678,9 @@ export default function App() {
       {/* Footer */}
       <footer className="bg-brand-cream pt-24 pb-12 px-6 border-t border-border transition-colors duration-300">
         <div className="max-w-7xl mx-auto text-center flex flex-col items-center">
-          <div className="flex flex-col items-center mb-6">
+          <div className="flex flex-col items-start mb-6">
             <a href="#" className="text-3xl font-serif font-bold tracking-tighter leading-none">AURA</a>
-            <span className="relative text-[10px] font-serif font-light tracking-[0.6em] uppercase opacity-40 mt-1">
+            <span className="relative text-[10px] font-serif font-light tracking-[0.6em] uppercase opacity-40 mt-1 -ml-1">
               PROFESSIONAL
               <motion.div 
                 className="absolute -top-1 -right-2 text-white drop-shadow-[0_0_5px_rgba(255,255,255,1)]"
